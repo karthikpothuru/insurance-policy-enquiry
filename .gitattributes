@@ -1,0 +1,2 @@
+# Preserve the supplied policy manifest's fingerprint across Git checkouts.
+data/synthetic_insurance_policies_manifest.csv -text

@@ -1,0 +1,17 @@
+{
+  "vector_provider": "faiss",
+  "embedding_provider": "offline",
+  "embedding_model": "sha256-bag-of-words-v1",
+  "fingerprint": "b03122ef0b8c8ee753e1496c933d3715c1e8268077223f72261243025308e9fe",
+  "source_count": 60,
+  "validated_count": 60,
+  "embedded_count": 60,
+  "indexed_count": 60,
+  "dimensions": 256,
+  "failed_records": 0,
+  "embedding_seconds": 0.010092299999996612,
+  "total_seconds": 0.11468809999996665,
+  "ready": true,
+  "failure": null,
+  "ephemeral": true
+}

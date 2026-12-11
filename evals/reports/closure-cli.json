@@ -1,0 +1,8 @@
+{
+  "profile_ready": true,
+  "expected_citations": true,
+  "followup": true,
+  "no_match": true,
+  "logical_exit": true,
+  "pii_markers_absent": true
+}

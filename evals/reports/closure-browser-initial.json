@@ -1,0 +1,10 @@
+{
+  "status": "FAILED",
+  "checks": [
+    "Loopback browser loaded one Streamlit chat input.",
+    "Synthetic onboarding remained masked and both cited policies were displayed.",
+    "Second browser and CLI could not take the active browser profile."
+  ],
+  "calls_during_test": 6,
+  "budget_total_after": 95
+}

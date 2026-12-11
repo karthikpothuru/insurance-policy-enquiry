@@ -1,0 +1,13 @@
+{
+  "status": "PASSED",
+  "checks": [
+    "Loopback browser loaded one Streamlit chat input.",
+    "Synthetic onboarding remained masked and both cited policies were displayed.",
+    "Second browser and CLI could not take the active browser profile.",
+    "Comparison, ordinal follow-up, exclusions and periodic checkpoint verified.",
+    "Exact 20-year request returned no match and the logical session ended.",
+    "Server restart, explicit resume, current filter precedence, category reset, safe injection handling and confirmed deletion verified."
+  ],
+  "calls_during_test": 29,
+  "budget_total_after": 124
+}

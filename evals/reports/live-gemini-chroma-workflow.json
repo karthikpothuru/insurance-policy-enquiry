@@ -1,0 +1,49 @@
+{
+  "vector_provider": "chroma",
+  "llm_model": "gemini-3.5-flash-lite",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "observed_events": [
+    "language_model provider=gemini latency_ms=671.90 tokens={'input_tokens': 81, 'output_tokens': 9, 'total_tokens': 90, 'input_token_details': {'cache_read': 0}}",
+    "language_model provider=gemini latency_ms=676.37 tokens={'input_tokens': 99, 'output_tokens': 10, 'total_tokens': 109, 'input_token_details': {'cache_read': 0}}",
+    "language_model provider=gemini latency_ms=1042.69 tokens={'input_tokens': 139, 'output_tokens': 128, 'total_tokens': 267, 'input_token_details': {'cache_read': 0}}",
+    "retrieval latency_ms=29.22 results=2 relaxed=False",
+    "language_model provider=gemini latency_ms=1208.66 tokens={'input_tokens': 700, 'output_tokens': 268, 'total_tokens': 968, 'input_token_details': {'cache_read': 0}}",
+    "language_model provider=gemini latency_ms=1269.07 tokens={'input_tokens': 301, 'output_tokens': 140, 'total_tokens': 441, 'input_token_details': {'cache_read': 0}}",
+    "memory_write latency_ms=5.34",
+    "language_model provider=gemini latency_ms=841.98 tokens={'input_tokens': 81, 'output_tokens': 5, 'total_tokens': 86, 'input_token_details': {'cache_read': 0}}",
+    "memory_read latency_ms=0.28",
+    "language_model provider=gemini latency_ms=767.15 tokens={'input_tokens': 99, 'output_tokens': 15, 'total_tokens': 114, 'input_token_details': {'cache_read': 0}}",
+    "language_model provider=gemini latency_ms=1104.08 tokens={'input_tokens': 139, 'output_tokens': 128, 'total_tokens': 267, 'input_token_details': {'cache_read': 0}}",
+    "retrieval latency_ms=25.50 results=0 relaxed=False",
+    "language_model provider=gemini latency_ms=1392.38 tokens={'input_tokens': 270, 'output_tokens': 162, 'total_tokens': 432, 'input_token_details': {'cache_read': 0}}",
+    "memory_write latency_ms=8.56"
+  ],
+  "checks": {
+    "initial_onboarding": true,
+    "positive_ids": true,
+    "citations": true,
+    "save_and_end": true,
+    "sqlite_tested_pii_absent": true,
+    "restart_onboarding": true,
+    "historical_term_preview": true,
+    "checkpoint_recovered": true,
+    "exact_20_year_no_match": true
+  },
+  "startup_ms": 14178.442,
+  "positive_turn_ms": 2965.887,
+  "positive_policy_ids": [
+    "SSI-PURE-102",
+    "VCA-PURE-110"
+  ],
+  "save_and_end_ms": 1282.669,
+  "indexed_count": 60,
+  "dimensions": 384,
+  "dataset_fingerprint": "b03122ef0b8c8ee753e1496c933d3715c1e8268077223f72261243025308e9fe",
+  "restart_ms": 2722.146,
+  "resume_ms": 0.387,
+  "resume_intent": "RESUME_MEMORY",
+  "exact_20_year_no_match_turn_ms": 1900.785,
+  "negative_policy_ids": [],
+  "negative_intent": "MODIFY_POLICY_SEARCH",
+  "passed": true
+}

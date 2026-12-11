@@ -1,0 +1,9 @@
+{
+  "status": "PASSED",
+  "checks": [
+    "Closing an active tab did not release the existing session for another browser.",
+    "After abrupt server shutdown, a new browser recovered the committed checkpoint."
+  ],
+  "calls_during_test": 6,
+  "budget_total_after": 239
+}

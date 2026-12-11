@@ -1,0 +1,48 @@
+{
+  "vector_provider": "chroma",
+  "llm_model": "gemini-3.5-flash-lite",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "observed_events": [
+    "language_model provider=gemini latency_ms=987.07 tokens={'input_tokens': 81, 'output_tokens': 9, 'total_tokens': 90, 'input_token_details': {'cache_read': 0}}",
+    "language_model provider=gemini latency_ms=845.99 tokens={'input_tokens': 99, 'output_tokens': 15, 'total_tokens': 114, 'input_token_details': {'cache_read': 0}}",
+    "language_model provider=gemini latency_ms=708.40 tokens={'input_tokens': 139, 'output_tokens': 102, 'total_tokens': 241, 'input_token_details': {'cache_read': 0}}",
+    "retrieval latency_ms=32.41 results=2 relaxed=False",
+    "language_model provider=gemini latency_ms=1002.42 tokens={'input_tokens': 700, 'output_tokens': 268, 'total_tokens': 968, 'input_token_details': {'cache_read': 0}}",
+    "language_model provider=gemini latency_ms=1476.51 tokens={'input_tokens': 301, 'output_tokens': 186, 'total_tokens': 487, 'input_token_details': {'cache_read': 0}}",
+    "memory_write latency_ms=8.04",
+    "language_model provider=gemini latency_ms=738.19 tokens={'input_tokens': 81, 'output_tokens': 5, 'total_tokens': 86, 'input_token_details': {'cache_read': 0}}",
+    "memory_read latency_ms=0.18",
+    "language_model provider=gemini latency_ms=1026.71 tokens={'input_tokens': 99, 'output_tokens': 15, 'total_tokens': 114, 'input_token_details': {'cache_read': 0}}",
+    "guardrail category=query",
+    "language_model provider=gemini latency_ms=1043.97 tokens={'input_tokens': 286, 'output_tokens': 140, 'total_tokens': 426, 'input_token_details': {'cache_read': 0}}",
+    "memory_write latency_ms=9.97"
+  ],
+  "checks": {
+    "initial_onboarding": true,
+    "positive_ids": true,
+    "citations": true,
+    "save_and_end": true,
+    "sqlite_tested_pii_absent": true,
+    "restart_onboarding": true,
+    "historical_term_preview": true,
+    "checkpoint_recovered": true,
+    "exact_20_year_no_match": false
+  },
+  "startup_ms": 13497.541,
+  "positive_turn_ms": 2598.269,
+  "positive_policy_ids": [
+    "SSI-PURE-102",
+    "VCA-PURE-110"
+  ],
+  "save_and_end_ms": 1498.128,
+  "indexed_count": 60,
+  "dimensions": 384,
+  "dataset_fingerprint": "b03122ef0b8c8ee753e1496c933d3715c1e8268077223f72261243025308e9fe",
+  "restart_ms": 2473.033,
+  "resume_ms": 0.272,
+  "resume_intent": "RESUME_MEMORY",
+  "exact_20_year_no_match_turn_ms": 1027.974,
+  "negative_policy_ids": [],
+  "negative_intent": "MODIFY_POLICY_SEARCH",
+  "passed": false
+}

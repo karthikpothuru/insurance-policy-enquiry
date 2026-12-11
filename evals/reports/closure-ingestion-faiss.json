@@ -1,0 +1,19 @@
+{
+  "vector_provider": "faiss",
+  "embedding_provider": "huggingface",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "fingerprint": "b03122ef0b8c8ee753e1496c933d3715c1e8268077223f72261243025308e9fe",
+  "source_count": 60,
+  "validated_count": 60,
+  "embedded_count": 60,
+  "indexed_count": 60,
+  "dimensions": 384,
+  "failed_records": 0,
+  "validation_seconds": 0.011852299999191018,
+  "embedding_seconds": 0.868925599999784,
+  "indexing_seconds": 0.030745899999601534,
+  "total_seconds": 0.9115287999993598,
+  "ready": true,
+  "failure": null,
+  "ephemeral": true
+}

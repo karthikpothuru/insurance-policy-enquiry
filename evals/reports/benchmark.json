@@ -1,0 +1,113 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.7",
+  "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "language_model": "deterministic-fixture-v1",
+  "embedding": "sha256-bag-of-words-v1",
+  "dataset_size": 60,
+  "iterations_per_provider": 15,
+  "cold_model_initialization_or_download": "not exercised",
+  "live_provider_measurement": "not exercised",
+  "results": {
+    "chroma": {
+      "ingestion": {
+        "samples": 15,
+        "median_ms": 135.076,
+        "p95_ms": 489.419,
+        "max_ms": 1253.256,
+        "target_ms": 5000,
+        "p95_meets_target": true
+      },
+      "retrieval": {
+        "samples": 15,
+        "median_ms": 1.548,
+        "p95_ms": 6.715,
+        "max_ms": 17.973,
+        "target_ms": 500,
+        "p95_meets_target": true
+      },
+      "response": {
+        "samples": 60,
+        "median_ms": 2.107,
+        "p95_ms": 2.676,
+        "max_ms": 4.353,
+        "target_ms": 4000,
+        "p95_meets_target": true
+      },
+      "sqlite_read": {
+        "samples": 15,
+        "median_ms": 0.154,
+        "p95_ms": 0.259,
+        "max_ms": 0.338,
+        "target_ms": 100,
+        "p95_meets_target": true
+      },
+      "sqlite_write": {
+        "samples": 15,
+        "median_ms": 2.55,
+        "p95_ms": 3.399,
+        "max_ms": 3.457,
+        "target_ms": 200,
+        "p95_meets_target": true
+      },
+      "response_with_summary": {
+        "samples": 15,
+        "median_ms": 5.088,
+        "p95_ms": 5.633,
+        "max_ms": 5.65,
+        "target_ms": null,
+        "p95_meets_target": null
+      }
+    },
+    "faiss": {
+      "ingestion": {
+        "samples": 15,
+        "median_ms": 17.834,
+        "p95_ms": 28.337,
+        "max_ms": 49.003,
+        "target_ms": 5000,
+        "p95_meets_target": true
+      },
+      "retrieval": {
+        "samples": 15,
+        "median_ms": 0.224,
+        "p95_ms": 0.298,
+        "max_ms": 0.299,
+        "target_ms": 500,
+        "p95_meets_target": true
+      },
+      "response": {
+        "samples": 60,
+        "median_ms": 0.829,
+        "p95_ms": 1.153,
+        "max_ms": 1.22,
+        "target_ms": 4000,
+        "p95_meets_target": true
+      },
+      "sqlite_read": {
+        "samples": 15,
+        "median_ms": 0.174,
+        "p95_ms": 0.258,
+        "max_ms": 0.313,
+        "target_ms": 100,
+        "p95_meets_target": true
+      },
+      "sqlite_write": {
+        "samples": 15,
+        "median_ms": 2.376,
+        "p95_ms": 2.834,
+        "max_ms": 3.085,
+        "target_ms": 200,
+        "p95_meets_target": true
+      },
+      "response_with_summary": {
+        "samples": 15,
+        "median_ms": 3.945,
+        "p95_ms": 6.143,
+        "max_ms": 8.008,
+        "target_ms": null,
+        "p95_meets_target": null
+      }
+    }
+  }
+}

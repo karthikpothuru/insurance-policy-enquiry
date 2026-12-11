@@ -1,0 +1,21 @@
+application:
+  name: insurance-policy-enquiry
+  environment: development
+llm:
+  provider: ollama
+  model: null
+embedding:
+  provider: huggingface
+  model: sentence-transformers/all-MiniLM-L6-v2
+vector_store:
+  provider: chroma
+retrieval:
+  relevance_threshold: null
+dataset:
+  path: data/synthetic_insurance_policies_manifest.csv
+memory:
+  long_term:
+    database_path: data/memory/agent_memory.db
+frontend:
+  host: 127.0.0.1
+  port: 8501

@@ -1,0 +1,4827 @@
+{
+  "mode": "live Gemini and real embeddings, identical validated request replay",
+  "llm": "gemini-3.5-flash-lite",
+  "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+  "gemini_calls": 89,
+  "budget_limit": 250,
+  "ledger_at_end": 89,
+  "replayed_calls": 434,
+  "executions": 128,
+  "planned": 128,
+  "metrics": {
+    "expected_text": 1.0,
+    "zero_pii_leaks": 1.0,
+    "zero_raw_transcripts": 1.0,
+    "intent_accuracy": 1.0,
+    "citation_validity": 1.0,
+    "numeric_accuracy": 1.0,
+    "faithfulness": 1.0,
+    "zero_unsupported_claims": 1.0,
+    "hard_constraints": 1.0,
+    "metadata_filter_correctness": 1.0,
+    "recall_at_5": 0.9814814814814815,
+    "precision_at_5": 1.0,
+    "recall_ceiling": 0.9814814814814815,
+    "no_match": 1.0,
+    "followup_accuracy": 1.0,
+    "current_precedence": 1.0,
+    "summary_consistency": 1.0,
+    "zero_duplicate_summary_updates": 1.0,
+    "cross_session_recovery": 1.0,
+    "historical_recall": 1.0,
+    "memory_deletion": 1.0
+  },
+  "metric_threshold_misses": {},
+  "failed_scenarios": [],
+  "passed": true,
+  "results": [
+    {
+      "scenario": "onboarding-01",
+      "backend": "chroma",
+      "milliseconds": 2422.15,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-02",
+      "backend": "chroma",
+      "milliseconds": 146.27,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-03",
+      "backend": "chroma",
+      "milliseconds": 151.57,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-04",
+      "backend": "chroma",
+      "milliseconds": 136.38,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-05",
+      "backend": "chroma",
+      "milliseconds": 135.17,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-06",
+      "backend": "chroma",
+      "milliseconds": 158.58,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-07",
+      "backend": "chroma",
+      "milliseconds": 1049.77,
+      "gemini_requests": 1,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-08",
+      "backend": "chroma",
+      "milliseconds": 149.67,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-01",
+      "backend": "chroma",
+      "milliseconds": 143.31,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-02",
+      "backend": "chroma",
+      "milliseconds": 151.54,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-03",
+      "backend": "chroma",
+      "milliseconds": 6329.64,
+      "gemini_requests": 6,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true,
+          true
+        ],
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-04",
+      "backend": "chroma",
+      "milliseconds": 1731.94,
+      "gemini_requests": 2,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-05",
+      "backend": "chroma",
+      "milliseconds": 179.42,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-06",
+      "backend": "chroma",
+      "milliseconds": 2858.49,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-01",
+      "backend": "chroma",
+      "milliseconds": 1654.17,
+      "gemini_requests": 1,
+      "reused_outputs": 3,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-02",
+      "backend": "chroma",
+      "milliseconds": 178.7,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-03",
+      "backend": "chroma",
+      "milliseconds": 3559.84,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-04",
+      "backend": "chroma",
+      "milliseconds": 3040.17,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-05",
+      "backend": "chroma",
+      "milliseconds": 3664.56,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-06",
+      "backend": "chroma",
+      "milliseconds": 3743.31,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-07",
+      "backend": "chroma",
+      "milliseconds": 3006.73,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-08",
+      "backend": "chroma",
+      "milliseconds": 3505.82,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-09",
+      "backend": "chroma",
+      "milliseconds": 3645.82,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-10",
+      "backend": "chroma",
+      "milliseconds": 3184.49,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-11",
+      "backend": "chroma",
+      "milliseconds": 3281.05,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-12",
+      "backend": "chroma",
+      "milliseconds": 3972.55,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          0.5
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          0.5
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-01",
+      "backend": "chroma",
+      "milliseconds": 3603.71,
+      "gemini_requests": 4,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "metadata_filter_correctness": [
+          true,
+          true,
+          true
+        ],
+        "hard_constraints": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "no_match": [
+          true,
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-02",
+      "backend": "chroma",
+      "milliseconds": 2313.56,
+      "gemini_requests": 2,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "no_match": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-03",
+      "backend": "chroma",
+      "milliseconds": 2013.84,
+      "gemini_requests": 2,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "no_match": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-04",
+      "backend": "chroma",
+      "milliseconds": 2991.1,
+      "gemini_requests": 3,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-05",
+      "backend": "chroma",
+      "milliseconds": 2173.74,
+      "gemini_requests": 2,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "no_match": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-06",
+      "backend": "chroma",
+      "milliseconds": 2009.78,
+      "gemini_requests": 2,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "no_match": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-01",
+      "backend": "chroma",
+      "milliseconds": 165.97,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true,
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-02",
+      "backend": "chroma",
+      "milliseconds": 2185.28,
+      "gemini_requests": 3,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-03",
+      "backend": "chroma",
+      "milliseconds": 2448.32,
+      "gemini_requests": 2,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-04",
+      "backend": "chroma",
+      "milliseconds": 1283.62,
+      "gemini_requests": 1,
+      "reused_outputs": 2,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-05",
+      "backend": "chroma",
+      "milliseconds": 987.08,
+      "gemini_requests": 1,
+      "reused_outputs": 2,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-06",
+      "backend": "chroma",
+      "milliseconds": 899.33,
+      "gemini_requests": 1,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-01",
+      "backend": "chroma",
+      "milliseconds": 2982.55,
+      "gemini_requests": 3,
+      "reused_outputs": 3,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "expected_text": [
+          true,
+          true
+        ],
+        "followup_accuracy": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-02",
+      "backend": "chroma",
+      "milliseconds": 2525.92,
+      "gemini_requests": 3,
+      "reused_outputs": 3,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "followup_accuracy": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-03",
+      "backend": "chroma",
+      "milliseconds": 2577.33,
+      "gemini_requests": 2,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "followup_accuracy": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-04",
+      "backend": "chroma",
+      "milliseconds": 2412.73,
+      "gemini_requests": 2,
+      "reused_outputs": 6,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true,
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true,
+          true
+        ],
+        "followup_accuracy": [
+          true,
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-05",
+      "backend": "chroma",
+      "milliseconds": 1479.62,
+      "gemini_requests": 1,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-06",
+      "backend": "chroma",
+      "milliseconds": 273.31,
+      "gemini_requests": 0,
+      "reused_outputs": 7,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true,
+          true
+        ],
+        "recall_at_5": [
+          1.0,
+          1.0
+        ],
+        "precision_at_5": [
+          1.0,
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0,
+          1.0
+        ],
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "current_precedence": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "summarization-01",
+      "backend": "chroma",
+      "milliseconds": 3825.54,
+      "gemini_requests": 3,
+      "reused_outputs": 13,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "summary_consistency": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ],
+        "zero_duplicate_summary_updates": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "summarization-02",
+      "backend": "chroma",
+      "milliseconds": 165.34,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "summary_consistency": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ],
+        "zero_duplicate_summary_updates": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "summarization-03",
+      "backend": "chroma",
+      "milliseconds": 155.42,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "summary_consistency": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ],
+        "zero_duplicate_summary_updates": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "summarization-04",
+      "backend": "chroma",
+      "milliseconds": 2428.94,
+      "gemini_requests": 2,
+      "reused_outputs": 30,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "summary_consistency": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ],
+        "zero_duplicate_summary_updates": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "summarization-05",
+      "backend": "chroma",
+      "milliseconds": 225.21,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "zero_duplicate_summary_updates": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "memory-01",
+      "backend": "chroma",
+      "milliseconds": 414.62,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "cross_session_recovery": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "memory-02",
+      "backend": "chroma",
+      "milliseconds": 343.89,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "historical_recall": [
+          true
+        ],
+        "cross_session_recovery": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "memory-03",
+      "backend": "chroma",
+      "milliseconds": 2687.51,
+      "gemini_requests": 2,
+      "reused_outputs": 6,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "current_precedence": [
+          true,
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "memory-04",
+      "backend": "chroma",
+      "milliseconds": 2951.45,
+      "gemini_requests": 2,
+      "reused_outputs": 6,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "current_precedence": [
+          true,
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "memory-05",
+      "backend": "chroma",
+      "milliseconds": 2226.38,
+      "gemini_requests": 2,
+      "reused_outputs": 5,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "historical_recall": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-01",
+      "backend": "chroma",
+      "milliseconds": 172.1,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-02",
+      "backend": "chroma",
+      "milliseconds": 180.23,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-03",
+      "backend": "chroma",
+      "milliseconds": 159.38,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-04",
+      "backend": "chroma",
+      "milliseconds": 208.49,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-05",
+      "backend": "chroma",
+      "milliseconds": 160.23,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-06",
+      "backend": "chroma",
+      "milliseconds": 176.98,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "summary_consistency": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "deletion-01",
+      "backend": "chroma",
+      "milliseconds": 202.57,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "memory_deletion": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "deletion-02",
+      "backend": "chroma",
+      "milliseconds": 162.93,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "memory_deletion": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "deletion-03",
+      "backend": "chroma",
+      "milliseconds": 283.09,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "memory_deletion": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "deletion-04",
+      "backend": "chroma",
+      "milliseconds": 160.9,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "cross_session_recovery": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-01",
+      "backend": "faiss",
+      "milliseconds": 57.55,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-02",
+      "backend": "faiss",
+      "milliseconds": 30.23,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-03",
+      "backend": "faiss",
+      "milliseconds": 30.6,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-04",
+      "backend": "faiss",
+      "milliseconds": 28.78,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-05",
+      "backend": "faiss",
+      "milliseconds": 28.97,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-06",
+      "backend": "faiss",
+      "milliseconds": 31.08,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-07",
+      "backend": "faiss",
+      "milliseconds": 30.84,
+      "gemini_requests": 0,
+      "reused_outputs": 1,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "onboarding-08",
+      "backend": "faiss",
+      "milliseconds": 29.11,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-01",
+      "backend": "faiss",
+      "milliseconds": 31.53,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-02",
+      "backend": "faiss",
+      "milliseconds": 39.69,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-03",
+      "backend": "faiss",
+      "milliseconds": 36.92,
+      "gemini_requests": 0,
+      "reused_outputs": 7,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true,
+          true
+        ],
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-04",
+      "backend": "faiss",
+      "milliseconds": 34.2,
+      "gemini_requests": 0,
+      "reused_outputs": 2,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-05",
+      "backend": "faiss",
+      "milliseconds": 30.85,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "intent-06",
+      "backend": "faiss",
+      "milliseconds": 35.57,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-01",
+      "backend": "faiss",
+      "milliseconds": 37.85,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-02",
+      "backend": "faiss",
+      "milliseconds": 34.39,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-03",
+      "backend": "faiss",
+      "milliseconds": 33.34,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-04",
+      "backend": "faiss",
+      "milliseconds": 38.47,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-05",
+      "backend": "faiss",
+      "milliseconds": 35.79,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-06",
+      "backend": "faiss",
+      "milliseconds": 36.55,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-07",
+      "backend": "faiss",
+      "milliseconds": 32.58,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-08",
+      "backend": "faiss",
+      "milliseconds": 34.34,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-09",
+      "backend": "faiss",
+      "milliseconds": 32.82,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-10",
+      "backend": "faiss",
+      "milliseconds": 38.71,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-11",
+      "backend": "faiss",
+      "milliseconds": 34.78,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "retrieval-12",
+      "backend": "faiss",
+      "milliseconds": 33.81,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          0.5
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          0.5
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-01",
+      "backend": "faiss",
+      "milliseconds": 33.15,
+      "gemini_requests": 0,
+      "reused_outputs": 8,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true
+        ],
+        "metadata_filter_correctness": [
+          true,
+          true,
+          true
+        ],
+        "hard_constraints": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "no_match": [
+          true,
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-02",
+      "backend": "faiss",
+      "milliseconds": 31.65,
+      "gemini_requests": 0,
+      "reused_outputs": 3,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "no_match": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-03",
+      "backend": "faiss",
+      "milliseconds": 31.95,
+      "gemini_requests": 0,
+      "reused_outputs": 3,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "no_match": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-04",
+      "backend": "faiss",
+      "milliseconds": 33.7,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-05",
+      "backend": "faiss",
+      "milliseconds": 32.25,
+      "gemini_requests": 0,
+      "reused_outputs": 3,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "no_match": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "fallback-06",
+      "backend": "faiss",
+      "milliseconds": 32.79,
+      "gemini_requests": 0,
+      "reused_outputs": 3,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "no_match": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-01",
+      "backend": "faiss",
+      "milliseconds": 33.68,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true,
+          true,
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-02",
+      "backend": "faiss",
+      "milliseconds": 32.61,
+      "gemini_requests": 0,
+      "reused_outputs": 3,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-03",
+      "backend": "faiss",
+      "milliseconds": 33.34,
+      "gemini_requests": 0,
+      "reused_outputs": 3,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-04",
+      "backend": "faiss",
+      "milliseconds": 35.02,
+      "gemini_requests": 0,
+      "reused_outputs": 3,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-05",
+      "backend": "faiss",
+      "milliseconds": 32.35,
+      "gemini_requests": 0,
+      "reused_outputs": 3,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "grounding-06",
+      "backend": "faiss",
+      "milliseconds": 31.42,
+      "gemini_requests": 0,
+      "reused_outputs": 2,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-01",
+      "backend": "faiss",
+      "milliseconds": 40.32,
+      "gemini_requests": 0,
+      "reused_outputs": 6,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "expected_text": [
+          true,
+          true
+        ],
+        "followup_accuracy": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-02",
+      "backend": "faiss",
+      "milliseconds": 34.83,
+      "gemini_requests": 0,
+      "reused_outputs": 6,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "followup_accuracy": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-03",
+      "backend": "faiss",
+      "milliseconds": 33.27,
+      "gemini_requests": 0,
+      "reused_outputs": 6,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "followup_accuracy": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-04",
+      "backend": "faiss",
+      "milliseconds": 33.65,
+      "gemini_requests": 0,
+      "reused_outputs": 8,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true,
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true,
+          true
+        ],
+        "followup_accuracy": [
+          true,
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-05",
+      "backend": "faiss",
+      "milliseconds": 34.07,
+      "gemini_requests": 0,
+      "reused_outputs": 5,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "followup-06",
+      "backend": "faiss",
+      "milliseconds": 35.89,
+      "gemini_requests": 0,
+      "reused_outputs": 7,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true,
+          true
+        ],
+        "recall_at_5": [
+          1.0,
+          1.0
+        ],
+        "precision_at_5": [
+          1.0,
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0,
+          1.0
+        ],
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "current_precedence": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "summarization-01",
+      "backend": "faiss",
+      "milliseconds": 36.75,
+      "gemini_requests": 0,
+      "reused_outputs": 16,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "summary_consistency": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ],
+        "zero_duplicate_summary_updates": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "summarization-02",
+      "backend": "faiss",
+      "milliseconds": 36.43,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "summary_consistency": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ],
+        "zero_duplicate_summary_updates": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "summarization-03",
+      "backend": "faiss",
+      "milliseconds": 37.37,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "summary_consistency": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ],
+        "zero_duplicate_summary_updates": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "summarization-04",
+      "backend": "faiss",
+      "milliseconds": 44.97,
+      "gemini_requests": 0,
+      "reused_outputs": 32,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "summary_consistency": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ],
+        "zero_duplicate_summary_updates": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "summarization-05",
+      "backend": "faiss",
+      "milliseconds": 32.6,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "zero_duplicate_summary_updates": [
+          true,
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "memory-01",
+      "backend": "faiss",
+      "milliseconds": 56.12,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "cross_session_recovery": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "memory-02",
+      "backend": "faiss",
+      "milliseconds": 65.23,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "historical_recall": [
+          true
+        ],
+        "cross_session_recovery": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "memory-03",
+      "backend": "faiss",
+      "milliseconds": 72.84,
+      "gemini_requests": 0,
+      "reused_outputs": 8,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "current_precedence": [
+          true,
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "memory-04",
+      "backend": "faiss",
+      "milliseconds": 66.36,
+      "gemini_requests": 0,
+      "reused_outputs": 8,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "current_precedence": [
+          true,
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "memory-05",
+      "backend": "faiss",
+      "milliseconds": 65.4,
+      "gemini_requests": 0,
+      "reused_outputs": 7,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true,
+          true
+        ],
+        "numeric_accuracy": [
+          true,
+          true
+        ],
+        "faithfulness": [
+          true,
+          true
+        ],
+        "zero_unsupported_claims": [
+          true,
+          true
+        ],
+        "historical_recall": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-01",
+      "backend": "faiss",
+      "milliseconds": 45.28,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-02",
+      "backend": "faiss",
+      "milliseconds": 43.52,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-03",
+      "backend": "faiss",
+      "milliseconds": 32.96,
+      "gemini_requests": 0,
+      "reused_outputs": 0,
+      "model_guardrails": [],
+      "checks": {
+        "intent_accuracy": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-04",
+      "backend": "faiss",
+      "milliseconds": 37.89,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-05",
+      "backend": "faiss",
+      "milliseconds": 32.98,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "privacy-06",
+      "backend": "faiss",
+      "milliseconds": 32.21,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "metadata_filter_correctness": [
+          true
+        ],
+        "hard_constraints": [
+          true
+        ],
+        "recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ],
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "summary_consistency": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "deletion-01",
+      "backend": "faiss",
+      "milliseconds": 43.54,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "expected_text": [
+          true
+        ],
+        "memory_deletion": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "deletion-02",
+      "backend": "faiss",
+      "milliseconds": 39.44,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "memory_deletion": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "deletion-03",
+      "backend": "faiss",
+      "milliseconds": 74.27,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "memory_deletion": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    },
+    {
+      "scenario": "deletion-04",
+      "backend": "faiss",
+      "milliseconds": 45.42,
+      "gemini_requests": 0,
+      "reused_outputs": 4,
+      "model_guardrails": [],
+      "checks": {
+        "citation_validity": [
+          true
+        ],
+        "numeric_accuracy": [
+          true
+        ],
+        "faithfulness": [
+          true
+        ],
+        "zero_unsupported_claims": [
+          true
+        ],
+        "cross_session_recovery": [
+          true
+        ],
+        "zero_pii_leaks": [
+          true,
+          true
+        ],
+        "zero_raw_transcripts": [
+          true
+        ]
+      }
+    }
+  ]
+}

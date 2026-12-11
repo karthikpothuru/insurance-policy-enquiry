@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": {
+    "local_onboarding_and_exit": true,
+    "unverified_exclusion_clarified_without_citations": true,
+    "known_exclusion_with_authoritative_citation": true,
+    "actual_dimensions_384": true
+  },
+  "model": "gemini-3.5-flash-lite",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "vector_store": "chroma",
+  "ledger_before": 239,
+  "ledger_after": 244,
+  "new_requests": 5,
+  "remaining_requests": 6
+}

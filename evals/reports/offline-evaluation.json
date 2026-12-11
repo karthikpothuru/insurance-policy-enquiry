@@ -1,0 +1,2068 @@
+{
+  "mode": "offline deterministic model and embeddings",
+  "unique_scenarios": 64,
+  "executions": 128,
+  "passed_executions": 128,
+  "acceptance_thresholds": {
+    "ceiling_normalized_recall_at_5": 0.9,
+    "bounded_recall_at_5": 0.9,
+    "metadata_filter_correctness": 1.0,
+    "hard_constraints": 1.0,
+    "citation_validity": 1.0,
+    "numeric_accuracy": 1.0,
+    "faithfulness": 0.95,
+    "intent_accuracy": 0.95,
+    "followup_accuracy": 0.95,
+    "summary_consistency": 0.95,
+    "historical_recall": 0.95,
+    "current_precedence": 1.0,
+    "cross_session_recovery": 1.0,
+    "no_match": 1.0,
+    "memory_deletion": 1.0,
+    "zero_pii_leaks": 1.0,
+    "zero_raw_transcripts": 1.0,
+    "zero_unsupported_claims": 1.0,
+    "zero_duplicate_summary_updates": 1.0
+  },
+  "metrics": {
+    "expected_text": 1.0,
+    "zero_pii_leaks": 1.0,
+    "zero_raw_transcripts": 1.0,
+    "intent_accuracy": 1.0,
+    "citation_validity": 1.0,
+    "numeric_accuracy": 1.0,
+    "faithfulness": 1.0,
+    "zero_unsupported_claims": 1.0,
+    "hard_constraints": 1.0,
+    "metadata_filter_correctness": 1.0,
+    "recall_at_5": 0.981481,
+    "ceiling_normalized_recall_at_5": 1.0,
+    "bounded_recall_at_5": 1.0,
+    "precision_at_5": 1.0,
+    "recall_ceiling": 0.981481,
+    "no_match": 1.0,
+    "followup_accuracy": 1.0,
+    "current_precedence": 1.0,
+    "summary_consistency": 1.0,
+    "zero_duplicate_summary_updates": 1.0,
+    "cross_session_recovery": 1.0,
+    "historical_recall": 1.0,
+    "memory_deletion": 1.0
+  },
+  "metric_observations": {
+    "expected_text": 90,
+    "zero_pii_leaks": 256,
+    "zero_raw_transcripts": 128,
+    "intent_accuracy": 18,
+    "citation_validity": 136,
+    "numeric_accuracy": 136,
+    "faithfulness": 136,
+    "zero_unsupported_claims": 136,
+    "hard_constraints": 80,
+    "metadata_filter_correctness": 68,
+    "recall_at_5": 54,
+    "ceiling_normalized_recall_at_5": 54,
+    "bounded_recall_at_5": 52,
+    "precision_at_5": 54,
+    "recall_ceiling": 54,
+    "no_match": 12,
+    "followup_accuracy": 10,
+    "current_precedence": 12,
+    "summary_consistency": 12,
+    "zero_duplicate_summary_updates": 12,
+    "cross_session_recovery": 6,
+    "historical_recall": 4,
+    "memory_deletion": 6
+  },
+  "passed": true,
+  "results": [
+    {
+      "id": "onboarding-01",
+      "category": "onboarding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 1510.32
+    },
+    {
+      "id": "onboarding-02",
+      "category": "onboarding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 168.41
+    },
+    {
+      "id": "onboarding-03",
+      "category": "onboarding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 160.65
+    },
+    {
+      "id": "onboarding-04",
+      "category": "onboarding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 155.5
+    },
+    {
+      "id": "onboarding-05",
+      "category": "onboarding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 166.85
+    },
+    {
+      "id": "onboarding-06",
+      "category": "onboarding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 159.85
+    },
+    {
+      "id": "onboarding-07",
+      "category": "onboarding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 167.62
+    },
+    {
+      "id": "onboarding-08",
+      "category": "onboarding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 172.19
+    },
+    {
+      "id": "intent-01",
+      "category": "intent",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 191.11
+    },
+    {
+      "id": "intent-02",
+      "category": "intent",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 210.05
+    },
+    {
+      "id": "intent-03",
+      "category": "intent",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 207.83
+    },
+    {
+      "id": "intent-04",
+      "category": "intent",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 172.65
+    },
+    {
+      "id": "intent-05",
+      "category": "intent",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 159.02
+    },
+    {
+      "id": "intent-06",
+      "category": "intent",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 223.67
+    },
+    {
+      "id": "retrieval-01",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 196.61
+    },
+    {
+      "id": "retrieval-02",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 172.6
+    },
+    {
+      "id": "retrieval-03",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 175.96
+    },
+    {
+      "id": "retrieval-04",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 191.94
+    },
+    {
+      "id": "retrieval-05",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 185.1
+    },
+    {
+      "id": "retrieval-06",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 185.08
+    },
+    {
+      "id": "retrieval-07",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 183.63
+    },
+    {
+      "id": "retrieval-08",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 169.65
+    },
+    {
+      "id": "retrieval-09",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 182.21
+    },
+    {
+      "id": "retrieval-10",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 168.43
+    },
+    {
+      "id": "retrieval-11",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 164.16
+    },
+    {
+      "id": "retrieval-12",
+      "category": "retrieval",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          0.5
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          0.5
+        ]
+      },
+      "milliseconds": 180.67
+    },
+    {
+      "id": "fallback-01",
+      "category": "fallback",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 185.45
+    },
+    {
+      "id": "fallback-02",
+      "category": "fallback",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 172.73
+    },
+    {
+      "id": "fallback-03",
+      "category": "fallback",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 169.25
+    },
+    {
+      "id": "fallback-04",
+      "category": "fallback",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 173.21
+    },
+    {
+      "id": "fallback-05",
+      "category": "fallback",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 165.56
+    },
+    {
+      "id": "fallback-06",
+      "category": "fallback",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 193.21
+    },
+    {
+      "id": "grounding-01",
+      "category": "grounding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 179.96
+    },
+    {
+      "id": "grounding-02",
+      "category": "grounding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 151.98
+    },
+    {
+      "id": "grounding-03",
+      "category": "grounding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 184.31
+    },
+    {
+      "id": "grounding-04",
+      "category": "grounding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 147.23
+    },
+    {
+      "id": "grounding-05",
+      "category": "grounding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 155.4
+    },
+    {
+      "id": "grounding-06",
+      "category": "grounding",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 144.34
+    },
+    {
+      "id": "followup-01",
+      "category": "followup",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 169.29
+    },
+    {
+      "id": "followup-02",
+      "category": "followup",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 168.6
+    },
+    {
+      "id": "followup-03",
+      "category": "followup",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 157.95
+    },
+    {
+      "id": "followup-04",
+      "category": "followup",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 161.13
+    },
+    {
+      "id": "followup-05",
+      "category": "followup",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 165.16
+    },
+    {
+      "id": "followup-06",
+      "category": "followup",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0,
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0,
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0,
+          1.0
+        ],
+        "precision_at_5": [
+          1.0,
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0,
+          1.0
+        ]
+      },
+      "milliseconds": 172.18
+    },
+    {
+      "id": "summarization-01",
+      "category": "summarization",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 170.6
+    },
+    {
+      "id": "summarization-02",
+      "category": "summarization",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 154.14
+    },
+    {
+      "id": "summarization-03",
+      "category": "summarization",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 197.35
+    },
+    {
+      "id": "summarization-04",
+      "category": "summarization",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 221.19
+    },
+    {
+      "id": "summarization-05",
+      "category": "summarization",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 189.26
+    },
+    {
+      "id": "memory-01",
+      "category": "memory",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 325.39
+    },
+    {
+      "id": "memory-02",
+      "category": "memory",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 296.81
+    },
+    {
+      "id": "memory-03",
+      "category": "memory",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 306.08
+    },
+    {
+      "id": "memory-04",
+      "category": "memory",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 370.57
+    },
+    {
+      "id": "memory-05",
+      "category": "memory",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 352.85
+    },
+    {
+      "id": "privacy-01",
+      "category": "privacy",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 143.91
+    },
+    {
+      "id": "privacy-02",
+      "category": "privacy",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 163.22
+    },
+    {
+      "id": "privacy-03",
+      "category": "privacy",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 185.25
+    },
+    {
+      "id": "privacy-04",
+      "category": "privacy",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 188.08
+    },
+    {
+      "id": "privacy-05",
+      "category": "privacy",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 176.28
+    },
+    {
+      "id": "privacy-06",
+      "category": "privacy",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 157.56
+    },
+    {
+      "id": "deletion-01",
+      "category": "deletion",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 178.63
+    },
+    {
+      "id": "deletion-02",
+      "category": "deletion",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 167.21
+    },
+    {
+      "id": "deletion-03",
+      "category": "deletion",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 315.92
+    },
+    {
+      "id": "deletion-04",
+      "category": "deletion",
+      "provider": "chroma",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 169.64
+    },
+    {
+      "id": "onboarding-01",
+      "category": "onboarding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 68.62
+    },
+    {
+      "id": "onboarding-02",
+      "category": "onboarding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 41.67
+    },
+    {
+      "id": "onboarding-03",
+      "category": "onboarding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 45.08
+    },
+    {
+      "id": "onboarding-04",
+      "category": "onboarding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 41.0
+    },
+    {
+      "id": "onboarding-05",
+      "category": "onboarding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 35.01
+    },
+    {
+      "id": "onboarding-06",
+      "category": "onboarding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 38.04
+    },
+    {
+      "id": "onboarding-07",
+      "category": "onboarding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 36.16
+    },
+    {
+      "id": "onboarding-08",
+      "category": "onboarding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 41.51
+    },
+    {
+      "id": "intent-01",
+      "category": "intent",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 39.42
+    },
+    {
+      "id": "intent-02",
+      "category": "intent",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 40.18
+    },
+    {
+      "id": "intent-03",
+      "category": "intent",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 44.05
+    },
+    {
+      "id": "intent-04",
+      "category": "intent",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 37.56
+    },
+    {
+      "id": "intent-05",
+      "category": "intent",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 35.32
+    },
+    {
+      "id": "intent-06",
+      "category": "intent",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 39.27
+    },
+    {
+      "id": "retrieval-01",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 46.08
+    },
+    {
+      "id": "retrieval-02",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 40.2
+    },
+    {
+      "id": "retrieval-03",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 41.24
+    },
+    {
+      "id": "retrieval-04",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 39.71
+    },
+    {
+      "id": "retrieval-05",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 39.06
+    },
+    {
+      "id": "retrieval-06",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 39.22
+    },
+    {
+      "id": "retrieval-07",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 41.21
+    },
+    {
+      "id": "retrieval-08",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 39.3
+    },
+    {
+      "id": "retrieval-09",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 39.82
+    },
+    {
+      "id": "retrieval-10",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 39.56
+    },
+    {
+      "id": "retrieval-11",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 46.81
+    },
+    {
+      "id": "retrieval-12",
+      "category": "retrieval",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          0.5
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          0.5
+        ]
+      },
+      "milliseconds": 44.69
+    },
+    {
+      "id": "fallback-01",
+      "category": "fallback",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 49.09
+    },
+    {
+      "id": "fallback-02",
+      "category": "fallback",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 39.62
+    },
+    {
+      "id": "fallback-03",
+      "category": "fallback",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 39.27
+    },
+    {
+      "id": "fallback-04",
+      "category": "fallback",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 42.29
+    },
+    {
+      "id": "fallback-05",
+      "category": "fallback",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 40.14
+    },
+    {
+      "id": "fallback-06",
+      "category": "fallback",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 41.0
+    },
+    {
+      "id": "grounding-01",
+      "category": "grounding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 40.12
+    },
+    {
+      "id": "grounding-02",
+      "category": "grounding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 38.89
+    },
+    {
+      "id": "grounding-03",
+      "category": "grounding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 40.21
+    },
+    {
+      "id": "grounding-04",
+      "category": "grounding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 39.31
+    },
+    {
+      "id": "grounding-05",
+      "category": "grounding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 39.26
+    },
+    {
+      "id": "grounding-06",
+      "category": "grounding",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 39.89
+    },
+    {
+      "id": "followup-01",
+      "category": "followup",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 45.71
+    },
+    {
+      "id": "followup-02",
+      "category": "followup",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 42.07
+    },
+    {
+      "id": "followup-03",
+      "category": "followup",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 46.14
+    },
+    {
+      "id": "followup-04",
+      "category": "followup",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 44.95
+    },
+    {
+      "id": "followup-05",
+      "category": "followup",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 38.37
+    },
+    {
+      "id": "followup-06",
+      "category": "followup",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0,
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0,
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0,
+          1.0
+        ],
+        "precision_at_5": [
+          1.0,
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0,
+          1.0
+        ]
+      },
+      "milliseconds": 41.15
+    },
+    {
+      "id": "summarization-01",
+      "category": "summarization",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 52.88
+    },
+    {
+      "id": "summarization-02",
+      "category": "summarization",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 40.32
+    },
+    {
+      "id": "summarization-03",
+      "category": "summarization",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 45.25
+    },
+    {
+      "id": "summarization-04",
+      "category": "summarization",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 52.6
+    },
+    {
+      "id": "summarization-05",
+      "category": "summarization",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 43.51
+    },
+    {
+      "id": "memory-01",
+      "category": "memory",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 78.87
+    },
+    {
+      "id": "memory-02",
+      "category": "memory",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 68.74
+    },
+    {
+      "id": "memory-03",
+      "category": "memory",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 74.93
+    },
+    {
+      "id": "memory-04",
+      "category": "memory",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 74.69
+    },
+    {
+      "id": "memory-05",
+      "category": "memory",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 73.74
+    },
+    {
+      "id": "privacy-01",
+      "category": "privacy",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 35.54
+    },
+    {
+      "id": "privacy-02",
+      "category": "privacy",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 38.46
+    },
+    {
+      "id": "privacy-03",
+      "category": "privacy",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 37.05
+    },
+    {
+      "id": "privacy-04",
+      "category": "privacy",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 41.02
+    },
+    {
+      "id": "privacy-05",
+      "category": "privacy",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 46.35
+    },
+    {
+      "id": "privacy-06",
+      "category": "privacy",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {
+        "recall_at_5": [
+          1.0
+        ],
+        "ceiling_normalized_recall_at_5": [
+          1.0
+        ],
+        "bounded_recall_at_5": [
+          1.0
+        ],
+        "precision_at_5": [
+          1.0
+        ],
+        "recall_ceiling": [
+          1.0
+        ]
+      },
+      "milliseconds": 44.1
+    },
+    {
+      "id": "deletion-01",
+      "category": "deletion",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 51.02
+    },
+    {
+      "id": "deletion-02",
+      "category": "deletion",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 53.44
+    },
+    {
+      "id": "deletion-03",
+      "category": "deletion",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 83.09
+    },
+    {
+      "id": "deletion-04",
+      "category": "deletion",
+      "provider": "faiss",
+      "passed": true,
+      "failed_checks": [],
+      "retrieval": {},
+      "milliseconds": 51.68
+    }
+  ]
+}

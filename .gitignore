@@ -1,0 +1,10 @@
+.venv/
+.uv-cache/
+.pip-cache/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+.env
+data/memory/*
