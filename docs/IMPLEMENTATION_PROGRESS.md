@@ -75,3 +75,9 @@ Opened 2026-12-10T22:04:01+05:30.
 Closed 2026-12-10T22:21:44+05:30. Ledger 244/250. The immutable CSV retained its SHA-256.
 
 [Final evidence](PHASE_1A_FINAL_RELEASE_REPORT.md)
+
+## Antigravity comparison · 2026-12-12
+
+Reviewed the separate AS-3 implementation in `C:\AntiGratvity workspace\insurance policy enquiry`. Adapted direct UIN lookup and inclusive day bounds using the existing AS-3 application and repository interfaces. UIN lookup reuses document-ID readback and skips query embedding. Grace, waiting, and free-look operators are parsed per field so a coverage qualifier cannot change a day constraint. The approved CSV has the same parsed rows as the Antigravity copy and a different byte fingerprint. The approved file remained unchanged.
+
+The complete offline suite passed with 118 tests and 6 live cases deselected. It includes focused ChromaDB and FAISS checks and the 128 offline golden executions. Ruff passed.

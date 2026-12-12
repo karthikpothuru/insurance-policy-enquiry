@@ -9,8 +9,8 @@ from pydantic import BaseModel
 from insurance_poc.conversation import (
     COMMAND_LIST,
     COMMANDS,
-    DOCUMENT_ID,
     GENERAL,
+    POLICY_REFERENCE,
     Intent,
     IntentResult,
     Session,
@@ -68,6 +68,7 @@ class Orchestrator:
         self.retriever = retriever
         self.repository = repository
         self.documents = documents
+        self.uin_to_id = {doc.metadata["uin"].upper(): doc_id for doc_id, doc in documents.items()}
 
     def handle(self, text: str, session: Session) -> Reply:
         command = text.strip().casefold().lstrip("/")
@@ -213,11 +214,9 @@ class Orchestrator:
 
     def _followup(self, text: str, session: Session, intent: Intent) -> Reply:
         comparison = intent == Intent.POLICY_COMPARISON
-        ids = references(text, session, comparison=comparison)
+        ids = references(text, session, comparison=comparison, uin_to_id=self.uin_to_id)
         if not ids or (comparison and len(ids) < 2):
-            return _policy(
-                "Please specify a displayed policy number or a policy document ID.", intent
-            )
+            return _policy("Please specify a displayed policy number, document ID or UIN.", intent)
         evidence = self.repository.get_by_ids(list(ids))
         if len(evidence) != len(ids):
             session.unresolved = True
@@ -230,7 +229,11 @@ class Orchestrator:
             re.I,
         )
         if (
-            not comparison and not fields and not DOCUMENT_ID.fullmatch(text.strip())
+            not comparison
+            and not fields
+            and not POLICY_REFERENCE.fullmatch(
+                re.sub(r"^uin\s*:?\s+", "", text.strip(), flags=re.I)
+            )
         ) or unsupported:
             session.unresolved = True
             return _policy(INSUFFICIENT, intent)

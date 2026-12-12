@@ -26,7 +26,12 @@ AMOUNT = re.compile(
     OP + r"(cover(?:age)?(?:\s+of)?\s+|sum assured(?:\s+of)?\s+)?"
     r"(?:(inr|₹|rs\.?)[ ]*)?(\d+(?:,\d+)*(?:\.\d+)?)\s*(crores?|lakhs?|lac|lacs)?"
 )
-DayField = Literal["grace_days", "freelook_days", "waiting_period_days"]
+DAY_PERIODS = {
+    "grace_days": r"grace(?:\s+period)?",
+    "waiting_period_days": r"(?:initial\s+)?waiting(?:\s+period)?",
+    "freelook_days": r"free[- ]?look(?:\s+period)?",
+}
+DAY_COUNT = r"(\d{1,3})\s*-?\s*days?\b"
 
 
 class SearchRequirements(BaseModel):
@@ -40,8 +45,11 @@ class SearchRequirements(BaseModel):
     max_coverage: int | None = Field(None, gt=0, le=10**12)
     insurer_code: str | None = Field(None, pattern=r"^[A-Z]{3}$")
     grace_days: int | None = Field(None, ge=0, le=1000)
+    grace_days_operator: Literal["gte", "lte"] | None = None
     waiting_period_days: int | None = Field(None, ge=0, le=1000)
+    waiting_period_days_operator: Literal["gte", "lte"] | None = None
     freelook_days: int | None = Field(None, ge=0, le=1000)
+    freelook_days_operator: Literal["gte", "lte"] | None = None
     exclusion_id: str | None = Field(None, pattern=r"^[A-Z]{3}-[A-Z]{4}-[0-9]{3}$")
 
     @model_validator(mode="after")
@@ -57,6 +65,9 @@ class SearchRequirements(BaseModel):
             and self.min_coverage > self.max_coverage
         ):
             raise ValueError("Minimum coverage exceeds maximum coverage.")
+        for field in DAY_PERIODS:
+            if getattr(self, f"{field}_operator") and getattr(self, field) is None:
+                raise ValueError("A period bound requires a number of days.")
         return self
 
     def semantic_query(self) -> str:
@@ -74,12 +85,18 @@ class SearchRequirements(BaseModel):
             ("min_coverage", "sum_assured_inr", "gte"),
             ("max_coverage", "sum_assured_inr", "lte"),
             ("insurer_code", "insurer_code", "eq"),
-            ("grace_days", "grace_days", "eq"),
-            ("waiting_period_days", "waiting_period_days", "eq"),
-            ("freelook_days", "freelook_days", "eq"),
         ):
             if (value := getattr(self, attr)) is not None:
                 terms.append(Filter(field=field, operator=op, value=value))
+        for field in DAY_PERIODS:
+            if (value := getattr(self, field)) is not None:
+                terms.append(
+                    Filter(
+                        field=field,
+                        operator=getattr(self, f"{field}_operator") or "eq",
+                        value=value,
+                    )
+                )
         if self.exclusion_id:
             document = (documents or {}).get(self.exclusion_id)
             if document is None:
@@ -154,6 +171,30 @@ def _coverage(text: str):
     return bounds
 
 
+def _period_constraints(text: str) -> dict:
+    constraints = {}
+    for field, label in DAY_PERIODS.items():
+        leading = re.findall(rf"\b{OP}{label}\s+(?:(?:of|is|to|must be)\s+)?{OP}{DAY_COUNT}", text)
+        if any(first and second and first != second for first, second, _ in leading):
+            raise ValueError("Please specify one operator per policy period.")
+        found = {(first or second, int(days)) for first, second, days in leading}
+        found.update(
+            (prefix, int(days))
+            for prefix, days in re.findall(rf"(?<![\w.,]){OP}{DAY_COUNT}\s+{label}\b", text)
+        )
+        if not found:
+            continue
+        if len(found) != 1:
+            raise ValueError("Please specify one day constraint per policy period.")
+        prefix, days = found.pop()
+        if prefix in {"around", "about", "approximately"}:
+            raise ValueError("Please specify an exact, minimum or maximum number of days.")
+        operator = _operator(prefix)
+        constraints[field] = days
+        constraints[f"{field}_operator"] = None if operator == "eq" else operator
+    return constraints
+
+
 def extract_requirements(
     text: str,
     previous: SearchRequirements | None,
@@ -216,18 +257,7 @@ def extract_requirements(
         raise ValueError("Please choose one insurer for the search.")
     if matched_insurers:
         data["insurer_code"] = matched_insurers.pop()
-    for key, label in (
-        ("grace_days", "grace"),
-        ("waiting_period_days", "waiting"),
-        ("freelook_days", "free[- ]?look"),
-    ):
-        match = re.search(rf"\b(\d{{1,3}})\s*\.?[- ]?\s*days?\s+{label}", text)
-        if not match:
-            match = re.search(
-                rf"\b{label}(?: period)?(?: of| is| must be)?\s+(\d{{1,3}})\s*days?", text
-            )
-        if match:
-            data[key] = int(match[1])
+    data.update(_period_constraints(text))
     if re.search(r"\bexclusions?\b", text):
         exclusions = {}
         for key, doc in sorted(docs.items()):

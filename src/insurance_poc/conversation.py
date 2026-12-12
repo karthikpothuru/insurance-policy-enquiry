@@ -44,6 +44,8 @@ COMMANDS = {
 }
 COMMAND_LIST = ", ".join(COMMANDS)
 DOCUMENT_ID = re.compile(r"\b[A-Z]{3}-[A-Z]{4}-\d{3}\b", re.I)
+UIN = re.compile(r"\b[A-Z]{3}\d{3}N\d{2}V\d{2}\b", re.I)
+POLICY_REFERENCE = re.compile(rf"{DOCUMENT_ID.pattern}|{UIN.pattern}", re.I)
 ORDINALS = {"first": 0, "second": 1, "third": 2, "fourth": 3, "fifth": 4}
 FACT_LABELS = {
     "grace_days": "Grace period",
@@ -105,19 +107,18 @@ def local_intent(text: str, session: Session) -> Intent:
         return Intent.CUSTOMER_PROFILE_UPDATE
     if re.search(r"\b(?:compare|comparison|contrast)\b", clean):
         return Intent.POLICY_COMPARISON
+    if POLICY_REFERENCE.search(text):
+        return Intent.POLICY_FOLLOW_UP
     if session.requirements and re.search(
         r"\b(?:increase|decrease|raise|lower|change|switch|minimum|maximum|instead)\b",
         clean,
     ):
         return Intent.MODIFY_POLICY_SEARCH
-    if DOCUMENT_ID.search(text) or (
-        session.shown
-        and (
-            re.search(
-                r"\b(first|second|third|fourth|fifth|previous|its|that|it|premium|claims?)\b", clean
-            )
-            or (fact_fields(clean) and "policy" not in clean and "years" not in clean)
+    if session.shown and (
+        re.search(
+            r"\b(first|second|third|fourth|fifth|previous|its|that|it|premium|claims?)\b", clean
         )
+        or (fact_fields(clean) and "policy" not in clean and "years" not in clean)
     ):
         return Intent.POLICY_FOLLOW_UP
     if re.match(r"^(?:what is|what are|define|explain)\b", clean) and fact_fields(clean):
@@ -129,8 +130,12 @@ def local_intent(text: str, session: Session) -> Intent:
     return Intent.OUT_OF_SCOPE
 
 
-def references(text: str, session: Session, *, comparison: bool) -> tuple[str, ...]:
-    ids = [match[0].upper() for match in DOCUMENT_ID.finditer(text)]
+def references(
+    text: str, session: Session, *, comparison: bool, uin_to_id: dict[str, str]
+) -> tuple[str, ...]:
+    # An unknown UIN remains an unresolved reference and cannot select a previous result.
+    explicit_references = (match[0].upper() for match in POLICY_REFERENCE.finditer(text))
+    ids = [uin_to_id.get(reference, reference) for reference in explicit_references]
     clean = text.casefold()
     first_two = comparison and bool(re.search(r"\bfirst two\b", clean))
     positions = [

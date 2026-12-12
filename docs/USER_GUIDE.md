@@ -17,3 +17,7 @@ Commands include `help`, `profile`, `status`, `resume`, `new chat`, `reset`, `cl
 ## Numeric requests and recovery
 
 Specify years for a policy duration, days for a waiting or grace period, and INR, lakh, crore or rupees for an amount. Use exact, minimum, maximum or approximately to clarify the intended comparison. The assistant requests clarification for unsupported negation or incompatible bounds. Closing a browser tab can leave the profile owned by the running app until the inactivity lease allows a new session. Explicit `exit` attempts a final checkpoint.
+
+Look up a policy by typing its UIN, such as `SSI674N35V01`. For a specific detail, ask “What is the grace period for SSI674N35V01?” Comparisons can mix UINs and document IDs.
+
+Use “at least 30 days grace period” or “a waiting period of at most 30 days” to set inclusive day bounds. Grace, waiting, and free-look constraints each accept an exact, minimum, or maximum number of days.
